@@ -1,0 +1,17 @@
+GIẢI THÍCH:
+1. JavaScript phụ trách: Tương tác và hành vi
+- HTML làm khung, CSS làm đẹp, còn JS làm cho trang web chuyển động và phản hồi
+ khi bạn bấm nút, 
+ cuộn chuột hoặc gõ chữ.
+
+2.Không muốn gán lại: const
+- Giải thích ngắn: const là viết tắt của constant (hằng số). 
+ Khai báo bằng const là khóa chết giá trị, 
+ nếu bạn cố tình thay đổi dữ liệu sau đó, máy tính sẽ báo lỗi ngay để bảo vệ code.
+
+3.So sánh nghiêm ngặt: ===
+-Giải thích ngắn: Dấu === bắt buộc cả giá trị và kiểu dữ liệu phải giống hệt nhau.
+
+-Ví dụ: Số 5 và chữ "5" nếu dùng == thì máy bảo Bằng nhau, 
+nhưng dùng === máy sẽ báo Khác nhau (vì một bên là số, một bên là chữ). 
+Dùng === giúp tránh lỗi sai logic.
